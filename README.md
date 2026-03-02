@@ -40,3 +40,16 @@ See `docs/api.md` for endpoint details.
 
 ---
 *Built by PCR | OpenCode Serve*
+
+## QA Review Process
+
+This repo uses automated QA reviews on all PRs.
+
+### Process:
+1. Open a PR → QA review is automatically requested
+2. QA agent reviews code
+3. Once approved, PR can be merged
+
+### Manual Review:
+If you need a human review, tag @olci or add reviewers manually.
+
